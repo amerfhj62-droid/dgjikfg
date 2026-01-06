@@ -1,8 +1,8 @@
 {
   "name": "Labia Extrema",
-  "short_name": "Labia VIP",
+  "short_name": "Labia Extrema",
   "description": "Área VIP exclusiva",
-  "start_url": "esse.html",
+  "start_url": "https://labiaextremaofc.netlify.app",
   "display": "standalone",
   "background_color": "#8b0000",
   "theme_color": "#b00000",
